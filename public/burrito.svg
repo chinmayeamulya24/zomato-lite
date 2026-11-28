@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <defs>
+    <clipPath id="end">
+      <ellipse cx="306" cy="132" rx="34" ry="50"/>
+    </clipPath>
+  </defs>
+
+  <!-- soft background shapes -->
+  <circle cx="200" cy="130" r="112" fill="#FFF2C2" opacity=".7"/>
+  <circle cx="82" cy="58" r="26" fill="#D6F2E4"/>
+  <circle cx="334" cy="214" r="20" fill="#E8E1FB"/>
+
+  <!-- plate shadow -->
+  <ellipse cx="200" cy="222" rx="128" ry="12" fill="#F7C9B4" opacity=".55"/>
+
+  <g transform="rotate(-14 200 140)">
+    <!-- tortilla body -->
+    <rect x="66" y="82" width="250" height="100" rx="50" fill="#F5D6A6" stroke="#E3B47A" stroke-width="3"/>
+    <!-- wrap folds -->
+    <path d="M118 86c18 30 18 64 0 94" stroke="#E3B47A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M176 84c14 32 14 66 0 98" stroke="#E3B47A" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    <path d="M232 84c12 32 12 66 0 98" stroke="#E3B47A" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+    <!-- toasted spots -->
+    <circle cx="96" cy="112" r="4" fill="#E7B98A"/>
+    <circle cx="150" cy="154" r="5" fill="#E7B98A"/>
+    <circle cx="206" cy="110" r="4" fill="#E7B98A"/>
+    <circle cx="262" cy="160" r="5" fill="#E7B98A"/>
+
+    <!-- open end with filling -->
+    <ellipse cx="306" cy="132" rx="34" ry="50" fill="#FFF6E0" stroke="#E3B47A" stroke-width="3"/>
+    <g clip-path="url(#end)">
+      <circle cx="292" cy="104" r="16" fill="#9FD8B8"/>
+      <circle cx="318" cy="98" r="12" fill="#B7E4C7"/>
+      <circle cx="298" cy="134" r="14" fill="#FFE29A"/>
+      <circle cx="322" cy="128" r="13" fill="#F6A8A0"/>
+      <circle cx="306" cy="160" r="15" fill="#F9D2A0"/>
+      <circle cx="286" cy="158" r="9" fill="#F6A8A0"/>
+      <circle cx="326" cy="158" r="10" fill="#9FD8B8"/>
+      <!-- paneer cubes -->
+      <rect x="300" y="112" width="10" height="10" rx="2" fill="#FFFDF7"/>
+      <rect x="284" y="126" width="9" height="9" rx="2" fill="#FFFDF7"/>
+      <rect x="314" y="142" width="9" height="9" rx="2" fill="#FFFDF7"/>
+    </g>
+  </g>
+
+  <!-- chili -->
+  <path d="M74 196c20 8 44 6 60-8" stroke="#F4846F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M134 188c4-6 10-8 14-6" stroke="#7DBF98" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- leaves -->
+  <path d="M330 52c-18 2-28 16-26 32 16-2 28-14 26-32Z" fill="#9FD8B8"/>
+  <path d="M352 76c-14-4-26 2-30 14 12 4 26-2 30-14Z" fill="#B7E4C7"/>
+
+  <!-- sparkles -->
+  <path d="M60 128l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#F4846F" opacity=".8"/>
+  <path d="M352 140l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#B9AEEF"/>
+</svg>
